@@ -12,10 +12,10 @@ $ status > Building Cool Stuff...
 ── skills ──────────────────────────────────────────────────────
 
 Python      ████████████████████████
-TypeScript  █████████████████████░░░
+Java        █████████████████████░░░
+Typescript  ██████████████████░░░░░░
 JavaScript  █████████████████░░░░░░░
-Rust        ██████████░░░░░░░░░░░░░░
-C / C++     ██████████████████░░░░░░
+C / C++     ██████████░░░░░░░░░░░░░░
 ```
 
 [LinkedIn](https://www.linkedin.com/in/aditya-vaish-370494243/) · [Discord](https://discord.com/users/setto_codescape_08) · [Email](mailto:adityavaish846@gmail.com) · [GitHub](https://github.com/vaishcodescape)
