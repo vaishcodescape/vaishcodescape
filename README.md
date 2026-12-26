@@ -4,7 +4,7 @@ community    Team Lead @ GDG · DAIICT · @ossdaiict
 
 `//`  *Every line of code I write is just  ~~$money~~  **creativity** in disguise*
 
-focus        AI agents · open source · developer tooling  
+focus        ai agents · data engineering · open source · developer tooling  
 
 $ status > Building Cool Stuff...
 
